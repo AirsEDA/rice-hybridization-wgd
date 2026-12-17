@@ -1,0 +1,22 @@
+{
+  "title": "Analysis scripts and processed matrices for “Transcriptional and epigenetic signatures of interspecific hybridization and whole-genome duplication in Asian and African rice”",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Mu, Hongrui",
+      "affiliation": "Institute of Plant Science and Resources, Okayama University, Japan"
+    }
+  ],
+  "description": "<p>Analysis scripts and two processed matrices for the study of gene expression and DNA methylation in diploid and tetraploid Asian and African rice hybrids. The data comprise RNA-seq counts for 18 libraries and regional DNA methylation counts in CG, CHG and CHH contexts. The README lists the manuscript authors and describes the sample labels and matrix columns.</p><p>The analysis code is licensed under the MIT License. The two matrices in the data directory are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). See LICENSE and DATA_LICENSE.md for the respective terms.</p>",
+  "keywords": [
+    "Oryza sativa",
+    "Oryza glaberrima",
+    "interspecific hybridization",
+    "whole-genome duplication",
+    "gene expression",
+    "DNA methylation"
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "language": "eng"
+}
